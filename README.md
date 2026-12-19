@@ -1,6 +1,6 @@
 # Merhaba, ben Zeynep 👋
 
-Makine öğrenmesi, derin öğrenme ve 5G çekirdek ağları üzerine çalışıyorum. Öğrendiklerimi projelere dökmeyi ve yazıya geçirmeyi seviyorum.
+Hitit Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Makine öğrenmesi, derin öğrenme ve 5G çekirdek ağları üzerine çalışıyorum. Öğrendiklerimi projelere dökmeyi ve yazıya geçirmeyi seviyorum.
 
 ## Üzerinde çalıştıklarım
 
