@@ -2,13 +2,13 @@
 
 Computer Engineering student at Hitit University.
 
-I work on machine learning, deep learning and 5G core networks, with a side interest in electronics.
+I work on machine learning, deep learning and 5G core networks, and electronic warfare (electronic support).
 
 ## What I'm working on
 
 - Machine learning and deep learning experiments
 - 5G core lab work with Open5GS, UERANSIM and Wireshark
-- Electronics projects
+- Electronic warfare, mainly electronic support (ES)
 
 ## Tech
 
